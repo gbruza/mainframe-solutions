@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MainFrame Solutions - Consultoría IT Especializada IBM</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <i class="fas fa-server"></i>
+                <span>MainFrame Solutions</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                <li><a href="#ventajas" class="nav-link">Ventajas</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-background">
+            <div class="hero-grid"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">Especialistas en</span>
+                    <span class="title-line highlight">Tecnologías IBM</span>
+                    <span class="title-line">Mainframe</span>
+                </h1>
+                <p class="hero-description">
+                    Expertos en COBOL, CICS, DB2 y JCL con más de 20 años de experiencia. 
+                    Ofrecemos soluciones empresariales de calidad superior, 100% remoto y con 
+                    profesionales altamente calificados certificados en tecnologías IBM.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contacto" class="btn btn-primary">Solicitar Consultoría</a>
+                    <a href="#servicios" class="btn btn-secondary">Ver Servicios</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="tech-stack">
+                    <div class="tech-item" data-tech="COBOL">
+                        <i class="fas fa-code"></i>
+                        <span>COBOL</span>
+                    </div>
+                    <div class="tech-item" data-tech="CICS">
+                        <i class="fas fa-terminal"></i>
+                        <span>CICS</span>
+                    </div>
+                    <div class="tech-item" data-tech="DB2">
+                        <i class="fas fa-database"></i>
+                        <span>DB2</span>
+                    </div>
+                    <div class="tech-item" data-tech="JCL">
+                        <i class="fas fa-cogs"></i>
+                        <span>JCL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Servicios Especializados</h2>
+                <p class="section-subtitle">Soluciones integrales en tecnologías mainframe empresariales</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Desarrollo COBOL</h3>
+                    <p>Desarrollo, migración y optimización de aplicaciones COBOL empresariales con las mejores prácticas de la industria.</p>
+                    <ul class="service-features">
+                        <li>Análisis y diseño de programas</li>
+                        <li>Optimización de rendimiento</li>
+                        <li>Migración de versiones</li>
+                        <li>Testing y debugging avanzado</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-terminal"></i>
+                    </div>
+                    <h3>CICS Transaction Server</h3>
+                    <p>Implementación y administración de sistemas de transacciones en tiempo real con CICS para entornos empresariales críticos.</p>
+                    <ul class="service-features">
+                        <li>Configuración de regiones CICS</li>
+                        <li>Desarrollo de transacciones</li>
+                        <li>Monitoreo de rendimiento</li>
+                        <li>Seguridad y autenticación</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>DB2 Database Management</h3>
+                    <p>Administración, tuning y migración de bases de datos DB2 en entornos z/OS con expertos certificados IBM.</p>
+                    <ul class="service-features">
+                        <li>Diseño y modelado de datos</li>
+                        <li>Administración de bases de datos</li>
+                        <li>Optimización de consultas SQL</li>
+                        <li>Backup y recovery strategies</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>JCL Job Control</h3>
+                    <p>Diseño y optimización de trabajos JCL para procesamiento batch eficiente en entornos mainframe empresariales.</p>
+                    <ul class="service-features">
+                        <li>Desarrollo de trabajos JCL</li>
+                        <li>Automatización de procesos</li>
+                        <li>Gestión de dependencias</li>
+                        <li>Monitoreo de ejecución</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="nosotros" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Sobre MainFrame Solutions</h2>
+                    <p class="about-description">
+                        Somos una consultora IT especializada en tecnologías mainframe IBM con más de 20 años de experiencia 
+                        en el mercado. Nuestro equipo está compuesto por expertos certificados en COBOL, CICS, DB2 y JCL, 
+                        con experiencia comprobada en proyectos empresariales de gran escala.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">20+</span>
+                            <span class="stat-label">Años de Experiencia</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">150+</span>
+                            <span class="stat-label">Proyectos Completados</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Expertos Certificados</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Trabajo Remoto</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="expertise-grid">
+                        <div class="expertise-item">
+                            <i class="fas fa-certificate"></i>
+                            <span>IBM Certified</span>
+                        </div>
+                        <div class="expertise-item">
+                            <i class="fas fa-award"></i>
+                            <span>Quality Assurance</span>
+                        </div>
+                        <div class="expertise-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>NDA Protected</span>
+                        </div>
+                        <div class="expertise-item">
+                            <i class="fas fa-clock"></i>
+                            <span>24/7 Support</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages Section -->
+    <section id="ventajas" class="advantages">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Ventajas del Trabajo Remoto</h2>
+                <p class="section-subtitle">Calidad profesional sin fronteras geográficas</p>
+            </div>
+            <div class="advantages-grid">
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Acceso Global</h3>
+                    <p>Contrate los mejores expertos en mainframe sin importar su ubicación geográfica. Calidad mundial a su alcance.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Flexibilidad Horaria</h3>
+                    <p>Adaptabilidad total a diferentes zonas horarias y horarios de trabajo para máxima productividad.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h3>Costos Optimizados</h3>
+                    <p>Reducción significativa de costos operativos sin comprometer la calidad del servicio profesional.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Productividad Mejorada</h3>
+                    <p>Entornos de trabajo personalizados que maximizan la eficiencia y el enfoque en resultados.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Seguridad Integral</h3>
+                    <p>Protocolos de seguridad avanzados y conexiones VPN para proteger la información sensible de su empresa.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Colaboración Total</h3>
+                    <p>Herramientas de comunicación y colaboración que facilitan el trabajo en equipo a distancia.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contáctenos</h2>
+                <p class="section-subtitle">Comience su proyecto con los mejores expertos en mainframe</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Información de Contacto</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@mainframesolutions.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+1 (555) 123-4567</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Disponibles 24/7 para proyectos urgentes</span>
+                    </div>
+                    <div class="contact-social">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required>
+                        <label for="name">Nombre Completo</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required>
+                        <label for="email">Correo Electrónico</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="company" name="company">
+                        <label for="company">Empresa (Opcional)</label>
+                    </div>
+                    <div class="form-group">
+                        <select id="service" name="service" required>
+                            <option value="">Seleccione un servicio</option>
+                            <option value="cobol">Desarrollo COBOL</option>
+                            <option value="cics">CICS Transaction Server</option>
+                            <option value="db2">DB2 Database Management</option>
+                            <option value="jcl">JCL Job Control</option>
+                            <option value="consultoria">Consultoría General</option>
+                        </select>
+                        <label for="service">Servicio Requerido</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <label for="message">Descripción del Proyecto</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar Solicitud</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <i class="fas fa-server"></i>
+                    <span>MainFrame Solutions</span>
+                </div>
+                <p class="footer-description">
+                    Expertos en tecnologías mainframe IBM - Calidad profesional, 100% remoto.
+                </p>
+                <div class="footer-bottom">
+                    <p>&copy; 2024 MainFrame Solutions. Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
